@@ -1,0 +1,17 @@
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+<h1>My Notes App</h1>
+
+<form method="POST">
+    <input name="note" placeholder="Enter note" required>
+    <button type="submit">Add</button>
+</form>
+
+{% for n in notes %}
+    <li>
+        {{ n.text }}
+    <small>({{ n.created_at }})</small>
+
+    <a href="/edit/{{ n.id }}">Edit</a>
+    <a href="/delete/{{ n.id }}">Delete</a>
+    </li>
+{% endfor %}

@@ -1,0 +1,9 @@
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}"><link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+<h2>Edit Note</h2>
+
+<form method="POST">
+    <input name="note" value="{{ note.text }}" required>
+    <button type="submit">Update</button>
+</form>
+
+<a href="/">Back</a>
